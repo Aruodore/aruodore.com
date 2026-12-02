@@ -1,5 +1,12 @@
 const entries = [
   {
+    title: 'Particle Smoothing: Later Evidence and Earlier Paths',
+    url: 'https://aruodore.com/pieces/particle-smoothing',
+    date: '2026-12-01T00:00:00Z',
+    summary:
+      'Later observations revise a nonlinear hidden trajectory across a sensor gap, while a backward particle calculation exposes the histories lost through resampling.',
+  },
+  {
     title: 'Variational Inference: Fitting a Posterior and Losing Its Shape',
     url: 'https://aruodore.com/pieces/variational-inference',
     date: '2026-11-24T00:00:00Z',
@@ -128,5 +135,5 @@ export default defineEventHandler((event) => {
         `<entry><title>${escapeXml(entry.title)}</title><id>${entry.url}</id><link href="${entry.url}"/><updated>${entry.date}</updated><summary>${escapeXml(entry.summary)}</summary></entry>`,
     )
     .join('')
-  return `<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom"><title>Aruodore</title><id>https://aruodore.com/</id><link href="https://aruodore.com/feed.xml" rel="self"/><link href="https://aruodore.com/"/><updated>2026-11-24T00:00:00Z</updated><author><name>Lucas Aruodore Adomi</name></author>${body}</feed>`
+  return `<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom"><title>Aruodore</title><id>https://aruodore.com/</id><link href="https://aruodore.com/feed.xml" rel="self"/><link href="https://aruodore.com/"/><updated>2026-12-01T00:00:00Z</updated><author><name>Lucas Aruodore Adomi</name></author>${body}</feed>`
 })

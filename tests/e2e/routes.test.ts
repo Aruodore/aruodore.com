@@ -21,6 +21,7 @@ const routes = [
   '/pieces/bayesian-optimisation',
   '/pieces/particle-filtering',
   '/pieces/variational-inference',
+  '/pieces/particle-smoothing',
   '/sketches',
   '/sketches/ornstein-uhlenbeck',
   '/notes',
@@ -182,6 +183,7 @@ test('@accessibility representative pages have no serious axe violations', async
     '/pieces/bayesian-optimisation',
     '/pieces/particle-filtering',
     '/pieces/variational-inference',
+    '/pieces/particle-smoothing',
     '/about',
   ]) {
     await page.goto(route)

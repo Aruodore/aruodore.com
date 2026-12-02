@@ -5,11 +5,14 @@ import { createView as pf } from '../../pieces/particle-filtering/figure'
 import { DEFAULT_SETTINGS as pfDefaults } from '../../pieces/particle-filtering/model'
 import { createView as vi } from '../../pieces/variational-inference/figure'
 import { DEFAULT_SETTINGS as viDefaults } from '../../pieces/variational-inference/model'
+import { createView as ps } from '../../pieces/particle-smoothing/figure'
+import { DEFAULT_SETTINGS as psDefaults } from '../../pieces/particle-smoothing/model'
 describe('new inference figures', () => {
   it.each([
     ['optimisation', () => bo(boDefaults)],
     ['filtering', () => pf(pfDefaults)],
     ['variational', () => vi(viDefaults)],
+    ['smoothing', () => ps(psDefaults)],
   ] as const)('%s renders accessible SVG at both sizes', (_, create) => {
     const view = create()
     for (const mobile of [false, true]) {
@@ -28,6 +31,7 @@ describe('continuous inference motion', () => {
     ['optimisation', () => bo({ ...boDefaults, iterations: 6 }), 'mean'],
     ['filtering', () => pf({ ...pfDefaults, inspect: 13 }), 'rug-particle-0'],
     ['variational', () => vi({ ...viDefaults, iteration: 1 }), 'q-1'],
+    ['smoothing', () => ps({ ...psDefaults, cutoff: 16 }), 'front'],
   ] as const)('%s updates persistent nodes through intermediate states', (_, create, key) => {
     const view = create()
     for (const mobile of [false, true]) {

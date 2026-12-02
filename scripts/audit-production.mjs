@@ -22,6 +22,7 @@ const routes = [
   '/pieces/bayesian-optimisation',
   '/pieces/particle-filtering',
   '/pieces/variational-inference',
+  '/pieces/particle-smoothing',
   '/sketches',
   '/sketches/ornstein-uhlenbeck',
   '/notes',
@@ -74,7 +75,7 @@ for (const route of routes) {
     }
     if (/^\/pieces\/[^/]+$/.test(route)) await inspectSocialCard(route, html)
     if (
-      /<(?:brownian-motion|ornstein-uhlenbeck|first-passage|beta-binomial-update|brownian-bridge|metropolis-hastings|gibbs-sampling|hamiltonian-monte-carlo|bootstrap|gaussian-process-regression|kalman-filtering|kalman-smoothing|extended-kalman-filtering|bayesian-optimisation|particle-filtering|variational-inference)(?:\s|>)/.test(
+      /<(?:brownian-motion|ornstein-uhlenbeck|first-passage|beta-binomial-update|brownian-bridge|metropolis-hastings|gibbs-sampling|hamiltonian-monte-carlo|bootstrap|gaussian-process-regression|kalman-filtering|kalman-smoothing|extended-kalman-filtering|bayesian-optimisation|particle-filtering|variational-inference|particle-smoothing)(?:\s|>)/.test(
         html,
       )
     )

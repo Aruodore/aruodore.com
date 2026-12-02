@@ -18,6 +18,7 @@ const paths = [
   '/pieces/bayesian-optimisation',
   '/pieces/particle-filtering',
   '/pieces/variational-inference',
+  '/pieces/particle-smoothing',
   '/sketches',
   '/sketches/ornstein-uhlenbeck',
   '/notes',
